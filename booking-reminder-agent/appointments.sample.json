@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Jordan",
+    "phone": "+13035550101",
+    "business": "Bright Smile Dental",
+    "when": "Tue at 2:00pm",
+    "status": "scheduled"
+  },
+  {
+    "name": "Riley",
+    "phone": "+13035550102",
+    "business": "Bright Smile Dental",
+    "when": "Tue at 3:30pm",
+    "status": "no_show"
+  }
+]

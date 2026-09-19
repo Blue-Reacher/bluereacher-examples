@@ -1,0 +1,15 @@
+{
+  "name": "claude-code-imessage-channel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An adapter so an AI coding agent can send and receive over iMessage with Blue Reacher.",
+  "type": "commonjs",
+  "main": "channel.js",
+  "scripts": {
+    "start": "node example.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

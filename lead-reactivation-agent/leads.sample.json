@@ -1,0 +1,22 @@
+[
+  {
+    "first_name": "Jordan",
+    "phone": "+13035550101",
+    "company_from": "Northwind Realty",
+    "rep": "Sam",
+    "last_touch": "the 3-bed listing on Pine St"
+  },
+  {
+    "first_name": "Riley",
+    "phone": "+13035550102",
+    "company_from": "Northwind Realty",
+    "rep": "Sam",
+    "last_touch": "financing options"
+  },
+  {
+    "first_name": "Casey",
+    "phone": "+13035550103",
+    "company_from": "Northwind Realty",
+    "rep": "Sam"
+  }
+]
