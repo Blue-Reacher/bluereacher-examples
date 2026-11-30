@@ -1,6 +1,6 @@
-# bluereacher-examples
+# bluereacher-examples: iMessage recipes for AI agents
 
-Runnable agent recipes for the [Blue Reacher](https://bluereacher.com) API. Each folder is a small, self-contained project you can copy, run, and adapt. They use Node's built-in `fetch`, `http`, and `crypto` with zero dependencies.
+Runnable recipes that give an AI agent an iMessage channel on a dedicated line from [Blue Reacher](https://bluereacher.com), the iMessage platform for sales teams and AI agents. Each folder is a small, self-contained project you can copy, run, and adapt. They use Node's built-in `fetch`, `http`, and `crypto` with zero dependencies.
 
 Every example runs safely with a test key (`brk_test_...`), which hits the simulator: request validation is identical, but no message is ever sent.
 
